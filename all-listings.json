@@ -5,101 +5,6 @@
       "total": 7,
       "results": [
         {
-          "property_id": "9373298585",
-          "listing_id": "3003768973",
-          "status": "for_sale",
-          "description": {
-            "sold_date": "2020-07-07",
-            "baths_consolidated": "2",
-            "beds": 2,
-            "lot_sqft": 4356,
-            "sqft": 1460,
-            "stories": 1,
-            "sold_price": 236000,
-            "__typename": "SearchHomeDescription"
-          },
-          "location": {
-            "address": {
-              "postal_code": "34142",
-              "state": "Florida",
-              "street_name": "Mayflower",
-              "street_number": "5888",
-              "city": "Ave Maria",
-              "coordinate": {
-                "lat": 26.314522,
-                "lon": -81.447325,
-                "__typename": "Coordinate"
-              },
-              "state_code": "FL",
-              "line": "5888 Mayflower Way",
-              "__typename": "SearchHomeAddress"
-            },
-            "county": {
-              "state_code": "FL",
-              "__typename": "HomeCounty"
-            },
-            "search_areas": [
-              {
-                "city": "ave maria",
-                "state_code": "fl",
-                "county": "collier",
-                "__typename": "SearchArea"
-              }
-            ],
-            "__typename": "SearchHomeLocation"
-          },
-          "list_price": 325000,
-          "photos": [
-            {
-              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            },
-            {
-              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m4147896922rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            },
-            {
-              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m725992733rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            }
-          ],
-          "primary_photo": {
-            "href": "https://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
-            "__typename": "HomePhoto"
-          },
-          "href": "https://www.realtor.com/realestateandhomes-detail/5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
-          "permalink": "5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
-          "advertisers": [
-            {
-              "fulfillment_id": "100732851",
-              "type": "seller",
-              "__typename": "HomeAdvertiser"
-            }
-          ],
-          "flags": {
-            "is_coming_soon": null,
-            "is_contingent": null,
-            "is_garage_present": true,
-            "is_new_construction": null,
-            "is_pending": null,
-            "is_short_sale": null,
-            "is_foreclosure": null,
-            "is_senior_community": true,
-            "is_for_rent": null,
-            "is_deal_available": null,
-            "is_price_excludes_land": null,
-            "is_promotion_present": null,
-            "is_subdivision": null,
-            "is_plan": null,
-            "is_price_reduced": null,
-            "is_new_listing": true,
-            "is_sales_builder": null,
-            "is_usda_eligible": null,
-            "__typename": "SearchHomeFlags"
-          },
-          "__typename": "SearchHome"
-        },
-        {
           "property_id": "9914610936",
           "listing_id": "3003728074",
           "status": "for_sale",
@@ -187,7 +92,7 @@
             "is_subdivision": null,
             "is_plan": null,
             "is_price_reduced": null,
-            "is_new_listing": true,
+            "is_new_listing": false,
             "is_sales_builder": null,
             "is_usda_eligible": null,
             "__typename": "SearchHomeFlags"
@@ -290,33 +195,33 @@
           "__typename": "SearchHome"
         },
         {
-          "property_id": "9337886864",
-          "listing_id": "2992804383",
+          "property_id": "9373298585",
+          "listing_id": "3003768973",
           "status": "for_sale",
           "description": {
-            "sold_date": "2023-04-27",
+            "sold_date": "2020-07-07",
             "baths_consolidated": "2",
             "beds": 2,
-            "lot_sqft": 7405,
-            "sqft": 1919,
+            "lot_sqft": 4356,
+            "sqft": 1460,
             "stories": 1,
-            "sold_price": 546130,
+            "sold_price": 236000,
             "__typename": "SearchHomeDescription"
           },
           "location": {
             "address": {
               "postal_code": "34142",
               "state": "Florida",
-              "street_name": "Harmony",
-              "street_number": "6217",
+              "street_name": "Mayflower",
+              "street_number": "5888",
               "city": "Ave Maria",
               "coordinate": {
-                "lat": 26.30636,
-                "lon": -81.434051,
+                "lat": 26.314522,
+                "lon": -81.447325,
                 "__typename": "Coordinate"
               },
               "state_code": "FL",
-              "line": "6217 Harmony Dr",
+              "line": "5888 Mayflower Way",
               "__typename": "SearchHomeAddress"
             },
             "county": {
@@ -333,27 +238,27 @@
             ],
             "__typename": "SearchHomeLocation"
           },
-          "list_price": 491900,
+          "list_price": 325000,
           "photos": [
             {
-              "href": "http://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m2143301201rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             },
             {
-              "href": "http://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m926704599rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m4147896922rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             },
             {
-              "href": "http://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m60445807rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m725992733rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             }
           ],
           "primary_photo": {
-            "href": "https://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m2143301201rd-w960_h720.jpg",
+            "href": "https://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
             "__typename": "HomePhoto"
           },
-          "href": "https://www.realtor.com/realestateandhomes-detail/6217-Harmony-Dr_Ave-Maria_FL_34142_M93378-86864",
-          "permalink": "6217-Harmony-Dr_Ave-Maria_FL_34142_M93378-86864",
+          "href": "https://www.realtor.com/realestateandhomes-detail/5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
+          "permalink": "5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
           "advertisers": [
             {
               "fulfillment_id": "100732851",
@@ -377,7 +282,7 @@
             "is_subdivision": null,
             "is_plan": null,
             "is_price_reduced": null,
-            "is_new_listing": false,
+            "is_new_listing": true,
             "is_sales_builder": null,
             "is_usda_eligible": null,
             "__typename": "SearchHomeFlags"
@@ -449,6 +354,101 @@
           },
           "href": "https://www.realtor.com/realestateandhomes-detail/6085-Triumph-Ln_Ave-Maria_FL_34142_M94149-44178",
           "permalink": "6085-Triumph-Ln_Ave-Maria_FL_34142_M94149-44178",
+          "advertisers": [
+            {
+              "fulfillment_id": "100732851",
+              "type": "seller",
+              "__typename": "HomeAdvertiser"
+            }
+          ],
+          "flags": {
+            "is_coming_soon": null,
+            "is_contingent": null,
+            "is_garage_present": true,
+            "is_new_construction": null,
+            "is_pending": null,
+            "is_short_sale": null,
+            "is_foreclosure": null,
+            "is_senior_community": true,
+            "is_for_rent": null,
+            "is_deal_available": null,
+            "is_price_excludes_land": null,
+            "is_promotion_present": null,
+            "is_subdivision": null,
+            "is_plan": null,
+            "is_price_reduced": null,
+            "is_new_listing": false,
+            "is_sales_builder": null,
+            "is_usda_eligible": null,
+            "__typename": "SearchHomeFlags"
+          },
+          "__typename": "SearchHome"
+        },
+        {
+          "property_id": "9337886864",
+          "listing_id": "2992804383",
+          "status": "for_sale",
+          "description": {
+            "sold_date": "2023-04-27",
+            "baths_consolidated": "2",
+            "beds": 2,
+            "lot_sqft": 7405,
+            "sqft": 1919,
+            "stories": 1,
+            "sold_price": 546130,
+            "__typename": "SearchHomeDescription"
+          },
+          "location": {
+            "address": {
+              "postal_code": "34142",
+              "state": "Florida",
+              "street_name": "Harmony",
+              "street_number": "6217",
+              "city": "Ave Maria",
+              "coordinate": {
+                "lat": 26.30636,
+                "lon": -81.434051,
+                "__typename": "Coordinate"
+              },
+              "state_code": "FL",
+              "line": "6217 Harmony Dr",
+              "__typename": "SearchHomeAddress"
+            },
+            "county": {
+              "state_code": "FL",
+              "__typename": "HomeCounty"
+            },
+            "search_areas": [
+              {
+                "city": "ave maria",
+                "state_code": "fl",
+                "county": "collier",
+                "__typename": "SearchArea"
+              }
+            ],
+            "__typename": "SearchHomeLocation"
+          },
+          "list_price": 491900,
+          "photos": [
+            {
+              "href": "http://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m2143301201rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            },
+            {
+              "href": "http://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m926704599rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            },
+            {
+              "href": "http://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m60445807rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            }
+          ],
+          "primary_photo": {
+            "href": "https://ap.rdcpix.com/50f55b5214bb5b60b14f2f1cb4b621a3l-m2143301201rd-w960_h720.jpg",
+            "__typename": "HomePhoto"
+          },
+          "href": "https://www.realtor.com/realestateandhomes-detail/6217-Harmony-Dr_Ave-Maria_FL_34142_M93378-86864",
+          "permalink": "6217-Harmony-Dr_Ave-Maria_FL_34142_M93378-86864",
           "advertisers": [
             {
               "fulfillment_id": "100732851",
