@@ -1,5 +1,27 @@
 [
   {
+    "property_id": "9208432128",
+    "status": "sold",
+    "holly_role": "seller",
+    "last_sold_date": "2026-12-10",
+    "last_sold_price": 975000,
+    "list_price": 1159000,
+    "address": {
+      "line": "4107 Traditions Dr",
+      "city": "Ave Maria",
+      "state_code": "FL",
+      "postal_code": "34142"
+    },
+    "description": {
+      "beds": 6,
+      "baths_consolidated": "6",
+      "sqft": 4674,
+      "type": "single_family",
+      "year_built": 2023
+    },
+    "primary_photo": "https://ap.rdcpix.com/b4e650413726d11f92c05ccb83f56768l-m941772325s.jpg"
+  },
+  {
     "property_id": "9606074382",
     "status": "sold",
     "holly_role": "seller",
