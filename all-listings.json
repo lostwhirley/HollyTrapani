@@ -5,101 +5,6 @@
       "total": 7,
       "results": [
         {
-          "property_id": "9373298585",
-          "listing_id": "3003768973",
-          "status": "for_sale",
-          "description": {
-            "sold_date": "2020-07-07",
-            "baths_consolidated": "2",
-            "beds": 2,
-            "lot_sqft": 4356,
-            "sqft": 1460,
-            "stories": 1,
-            "sold_price": 236000,
-            "__typename": "SearchHomeDescription"
-          },
-          "location": {
-            "address": {
-              "postal_code": "34142",
-              "state": "Florida",
-              "street_name": "Mayflower",
-              "street_number": "5888",
-              "city": "Ave Maria",
-              "coordinate": {
-                "lat": 26.314522,
-                "lon": -81.447325,
-                "__typename": "Coordinate"
-              },
-              "state_code": "FL",
-              "line": "5888 Mayflower Way",
-              "__typename": "SearchHomeAddress"
-            },
-            "county": {
-              "state_code": "FL",
-              "__typename": "HomeCounty"
-            },
-            "search_areas": [
-              {
-                "city": "ave maria",
-                "state_code": "fl",
-                "county": "collier",
-                "__typename": "SearchArea"
-              }
-            ],
-            "__typename": "SearchHomeLocation"
-          },
-          "list_price": 325000,
-          "photos": [
-            {
-              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            },
-            {
-              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m4147896922rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            },
-            {
-              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m725992733rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            }
-          ],
-          "primary_photo": {
-            "href": "https://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
-            "__typename": "HomePhoto"
-          },
-          "href": "https://www.realtor.com/realestateandhomes-detail/5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
-          "permalink": "5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
-          "advertisers": [
-            {
-              "fulfillment_id": "100732851",
-              "type": "seller",
-              "__typename": "HomeAdvertiser"
-            }
-          ],
-          "flags": {
-            "is_coming_soon": null,
-            "is_contingent": null,
-            "is_garage_present": true,
-            "is_new_construction": null,
-            "is_pending": null,
-            "is_short_sale": null,
-            "is_foreclosure": null,
-            "is_senior_community": true,
-            "is_for_rent": null,
-            "is_deal_available": null,
-            "is_price_excludes_land": null,
-            "is_promotion_present": null,
-            "is_subdivision": null,
-            "is_plan": null,
-            "is_price_reduced": null,
-            "is_new_listing": false,
-            "is_sales_builder": null,
-            "is_usda_eligible": null,
-            "__typename": "SearchHomeFlags"
-          },
-          "__typename": "SearchHome"
-        },
-        {
           "property_id": "9914610936",
           "listing_id": "3003728074",
           "status": "for_sale",
@@ -195,128 +100,33 @@
           "__typename": "SearchHome"
         },
         {
-          "property_id": "9606074382",
-          "listing_id": "2999452079",
+          "property_id": "9373298585",
+          "listing_id": "3003768973",
           "status": "for_sale",
           "description": {
-            "sold_date": "2023-09-08",
-            "baths_consolidated": "5",
-            "beds": 5,
-            "lot_sqft": 9148,
-            "sqft": 4272,
-            "stories": 2,
-            "sold_price": 975000,
-            "__typename": "SearchHomeDescription"
-          },
-          "location": {
-            "address": {
-              "postal_code": "34142",
-              "state": "Florida",
-              "street_name": "Traditions",
-              "street_number": "4151",
-              "city": "Ave Maria",
-              "coordinate": {
-                "lat": 26.34577,
-                "lon": -81.436196,
-                "__typename": "Coordinate"
-              },
-              "state_code": "FL",
-              "line": "4151 Traditions Dr",
-              "__typename": "SearchHomeAddress"
-            },
-            "county": {
-              "state_code": "FL",
-              "__typename": "HomeCounty"
-            },
-            "search_areas": [
-              {
-                "city": "ave maria",
-                "state_code": "fl",
-                "county": "collier",
-                "__typename": "SearchArea"
-              }
-            ],
-            "__typename": "SearchHomeLocation"
-          },
-          "list_price": 999999,
-          "photos": [
-            {
-              "href": "http://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m2790047383rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            },
-            {
-              "href": "http://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m3570776019rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            },
-            {
-              "href": "http://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m1769076372rd-w960_h720.jpg",
-              "__typename": "HomePhoto"
-            }
-          ],
-          "primary_photo": {
-            "href": "https://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m2790047383rd-w960_h720.jpg",
-            "__typename": "HomePhoto"
-          },
-          "href": "https://www.realtor.com/realestateandhomes-detail/4151-Traditions-Dr_Ave-Maria_FL_34142_M96060-74382",
-          "permalink": "4151-Traditions-Dr_Ave-Maria_FL_34142_M96060-74382",
-          "advertisers": [
-            {
-              "fulfillment_id": "100732851",
-              "type": "seller",
-              "__typename": "HomeAdvertiser"
-            }
-          ],
-          "flags": {
-            "is_coming_soon": null,
-            "is_contingent": null,
-            "is_garage_present": true,
-            "is_new_construction": null,
-            "is_pending": null,
-            "is_short_sale": null,
-            "is_foreclosure": null,
-            "is_senior_community": null,
-            "is_for_rent": null,
-            "is_deal_available": null,
-            "is_price_excludes_land": null,
-            "is_promotion_present": null,
-            "is_subdivision": null,
-            "is_plan": null,
-            "is_price_reduced": null,
-            "is_new_listing": false,
-            "is_sales_builder": null,
-            "is_usda_eligible": null,
-            "__typename": "SearchHomeFlags"
-          },
-          "__typename": "SearchHome"
-        },
-        {
-          "property_id": "9414944178",
-          "listing_id": "2999297311",
-          "status": "for_sale",
-          "description": {
-            "sold_date": "2016-01-12",
+            "sold_date": "2020-07-07",
             "baths_consolidated": "2",
             "beds": 2,
-            "lot_sqft": 7841,
-            "sqft": 1784,
+            "lot_sqft": 4356,
+            "sqft": 1460,
             "stories": 1,
-            "sold_price": 280033,
+            "sold_price": 236000,
             "__typename": "SearchHomeDescription"
           },
           "location": {
             "address": {
               "postal_code": "34142",
               "state": "Florida",
-              "street_name": "Triumph",
-              "street_number": "6085",
+              "street_name": "Mayflower",
+              "street_number": "5888",
               "city": "Ave Maria",
               "coordinate": {
-                "lat": 26.307706,
-                "lon": -81.438922,
+                "lat": 26.314522,
+                "lon": -81.447325,
                 "__typename": "Coordinate"
               },
               "state_code": "FL",
-              "line": "6085 Triumph Ln",
+              "line": "5888 Mayflower Way",
               "__typename": "SearchHomeAddress"
             },
             "county": {
@@ -333,27 +143,27 @@
             ],
             "__typename": "SearchHomeLocation"
           },
-          "list_price": 399900,
+          "list_price": 325000,
           "photos": [
             {
-              "href": "http://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m2338227389rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             },
             {
-              "href": "http://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m3191002706rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m4147896922rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             },
             {
-              "href": "http://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m65565455rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m725992733rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             }
           ],
           "primary_photo": {
-            "href": "https://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m2338227389rd-w960_h720.jpg",
+            "href": "https://ap.rdcpix.com/c17ed12c0746107f5eceec7892b4770al-m1320906067rd-w960_h720.jpg",
             "__typename": "HomePhoto"
           },
-          "href": "https://www.realtor.com/realestateandhomes-detail/6085-Triumph-Ln_Ave-Maria_FL_34142_M94149-44178",
-          "permalink": "6085-Triumph-Ln_Ave-Maria_FL_34142_M94149-44178",
+          "href": "https://www.realtor.com/realestateandhomes-detail/5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
+          "permalink": "5888-Mayflower-Way_Ave-Maria_FL_34142_M93732-98585",
           "advertisers": [
             {
               "fulfillment_id": "100732851",
@@ -480,6 +290,101 @@
           "__typename": "SearchHome"
         },
         {
+          "property_id": "5496856176",
+          "listing_id": "3004494055",
+          "status": "for_sale",
+          "description": {
+            "sold_date": "2015-07-02",
+            "baths_consolidated": "2.5",
+            "beds": 3,
+            "lot_sqft": 3920,
+            "sqft": 2007,
+            "stories": 2,
+            "sold_price": 228529,
+            "__typename": "SearchHomeDescription"
+          },
+          "location": {
+            "address": {
+              "postal_code": "34142",
+              "state": "Florida",
+              "street_name": "Ferris",
+              "street_number": "5478",
+              "city": "Ave Maria",
+              "coordinate": {
+                "lat": 26.322539,
+                "lon": -81.436039,
+                "__typename": "Coordinate"
+              },
+              "state_code": "FL",
+              "line": "5478 Ferris Ave",
+              "__typename": "SearchHomeAddress"
+            },
+            "county": {
+              "state_code": "FL",
+              "__typename": "HomeCounty"
+            },
+            "search_areas": [
+              {
+                "city": "ave maria",
+                "state_code": "fl",
+                "county": "collier",
+                "__typename": "SearchArea"
+              }
+            ],
+            "__typename": "SearchHomeLocation"
+          },
+          "list_price": 324900,
+          "photos": [
+            {
+              "href": "http://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m2579342897rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            },
+            {
+              "href": "http://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m462443536rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            },
+            {
+              "href": "http://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m3245607340rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            }
+          ],
+          "primary_photo": {
+            "href": "https://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m2579342897rd-w960_h720.jpg",
+            "__typename": "HomePhoto"
+          },
+          "href": "https://www.realtor.com/realestateandhomes-detail/5478-Ferris-Ave_Ave-Maria_FL_34142_M54968-56176",
+          "permalink": "5478-Ferris-Ave_Ave-Maria_FL_34142_M54968-56176",
+          "advertisers": [
+            {
+              "fulfillment_id": "100732851",
+              "type": "seller",
+              "__typename": "HomeAdvertiser"
+            }
+          ],
+          "flags": {
+            "is_coming_soon": null,
+            "is_contingent": null,
+            "is_garage_present": true,
+            "is_new_construction": null,
+            "is_pending": null,
+            "is_short_sale": null,
+            "is_foreclosure": true,
+            "is_senior_community": null,
+            "is_for_rent": null,
+            "is_deal_available": null,
+            "is_price_excludes_land": null,
+            "is_promotion_present": null,
+            "is_subdivision": null,
+            "is_plan": null,
+            "is_price_reduced": null,
+            "is_new_listing": true,
+            "is_sales_builder": null,
+            "is_usda_eligible": null,
+            "__typename": "SearchHomeFlags"
+          },
+          "__typename": "SearchHome"
+        },
+        {
           "property_id": "9337886864",
           "listing_id": "2992804383",
           "status": "for_sale",
@@ -575,33 +480,33 @@
           "__typename": "SearchHome"
         },
         {
-          "property_id": "5496856176",
-          "listing_id": "3004494055",
+          "property_id": "9414944178",
+          "listing_id": "2999297311",
           "status": "for_sale",
           "description": {
-            "sold_date": "2015-07-02",
-            "baths_consolidated": "2.5",
-            "beds": 3,
-            "lot_sqft": 3920,
-            "sqft": 2007,
-            "stories": 2,
-            "sold_price": 228529,
+            "sold_date": "2016-01-12",
+            "baths_consolidated": "2",
+            "beds": 2,
+            "lot_sqft": 7841,
+            "sqft": 1784,
+            "stories": 1,
+            "sold_price": 280033,
             "__typename": "SearchHomeDescription"
           },
           "location": {
             "address": {
               "postal_code": "34142",
               "state": "Florida",
-              "street_name": "Ferris",
-              "street_number": "5478",
+              "street_name": "Triumph",
+              "street_number": "6085",
               "city": "Ave Maria",
               "coordinate": {
-                "lat": 26.322539,
-                "lon": -81.436039,
+                "lat": 26.307706,
+                "lon": -81.438922,
                 "__typename": "Coordinate"
               },
               "state_code": "FL",
-              "line": "5478 Ferris Ave",
+              "line": "6085 Triumph Ln",
               "__typename": "SearchHomeAddress"
             },
             "county": {
@@ -618,27 +523,27 @@
             ],
             "__typename": "SearchHomeLocation"
           },
-          "list_price": 324900,
+          "list_price": 399900,
           "photos": [
             {
-              "href": "http://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m2579342897rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m2338227389rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             },
             {
-              "href": "http://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m462443536rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m3191002706rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             },
             {
-              "href": "http://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m3245607340rd-w960_h720.jpg",
+              "href": "http://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m65565455rd-w960_h720.jpg",
               "__typename": "HomePhoto"
             }
           ],
           "primary_photo": {
-            "href": "https://ap.rdcpix.com/178a29e399f9d166c39eaf6d416563e0l-m2579342897rd-w960_h720.jpg",
+            "href": "https://ap.rdcpix.com/12bbcedc74184aaecb3cc6eefc3be172l-m2338227389rd-w960_h720.jpg",
             "__typename": "HomePhoto"
           },
-          "href": "https://www.realtor.com/realestateandhomes-detail/5478-Ferris-Ave_Ave-Maria_FL_34142_M54968-56176",
-          "permalink": "5478-Ferris-Ave_Ave-Maria_FL_34142_M54968-56176",
+          "href": "https://www.realtor.com/realestateandhomes-detail/6085-Triumph-Ln_Ave-Maria_FL_34142_M94149-44178",
+          "permalink": "6085-Triumph-Ln_Ave-Maria_FL_34142_M94149-44178",
           "advertisers": [
             {
               "fulfillment_id": "100732851",
@@ -653,7 +558,102 @@
             "is_new_construction": null,
             "is_pending": null,
             "is_short_sale": null,
-            "is_foreclosure": true,
+            "is_foreclosure": null,
+            "is_senior_community": true,
+            "is_for_rent": null,
+            "is_deal_available": null,
+            "is_price_excludes_land": null,
+            "is_promotion_present": null,
+            "is_subdivision": null,
+            "is_plan": null,
+            "is_price_reduced": null,
+            "is_new_listing": false,
+            "is_sales_builder": null,
+            "is_usda_eligible": null,
+            "__typename": "SearchHomeFlags"
+          },
+          "__typename": "SearchHome"
+        },
+        {
+          "property_id": "9606074382",
+          "listing_id": "2999452079",
+          "status": "for_sale",
+          "description": {
+            "sold_date": "2023-09-08",
+            "baths_consolidated": "5",
+            "beds": 5,
+            "lot_sqft": 9148,
+            "sqft": 4272,
+            "stories": 2,
+            "sold_price": 975000,
+            "__typename": "SearchHomeDescription"
+          },
+          "location": {
+            "address": {
+              "postal_code": "34142",
+              "state": "Florida",
+              "street_name": "Traditions",
+              "street_number": "4151",
+              "city": "Ave Maria",
+              "coordinate": {
+                "lat": 26.34577,
+                "lon": -81.436196,
+                "__typename": "Coordinate"
+              },
+              "state_code": "FL",
+              "line": "4151 Traditions Dr",
+              "__typename": "SearchHomeAddress"
+            },
+            "county": {
+              "state_code": "FL",
+              "__typename": "HomeCounty"
+            },
+            "search_areas": [
+              {
+                "city": "ave maria",
+                "state_code": "fl",
+                "county": "collier",
+                "__typename": "SearchArea"
+              }
+            ],
+            "__typename": "SearchHomeLocation"
+          },
+          "list_price": 999999,
+          "photos": [
+            {
+              "href": "http://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m2790047383rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            },
+            {
+              "href": "http://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m3570776019rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            },
+            {
+              "href": "http://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m1769076372rd-w960_h720.jpg",
+              "__typename": "HomePhoto"
+            }
+          ],
+          "primary_photo": {
+            "href": "https://ap.rdcpix.com/b41a8f1ef09638f75c59f332843413f8l-m2790047383rd-w960_h720.jpg",
+            "__typename": "HomePhoto"
+          },
+          "href": "https://www.realtor.com/realestateandhomes-detail/4151-Traditions-Dr_Ave-Maria_FL_34142_M96060-74382",
+          "permalink": "4151-Traditions-Dr_Ave-Maria_FL_34142_M96060-74382",
+          "advertisers": [
+            {
+              "fulfillment_id": "100732851",
+              "type": "seller",
+              "__typename": "HomeAdvertiser"
+            }
+          ],
+          "flags": {
+            "is_coming_soon": null,
+            "is_contingent": null,
+            "is_garage_present": true,
+            "is_new_construction": null,
+            "is_pending": null,
+            "is_short_sale": null,
+            "is_foreclosure": null,
             "is_senior_community": null,
             "is_for_rent": null,
             "is_deal_available": null,
@@ -662,7 +662,7 @@
             "is_subdivision": null,
             "is_plan": null,
             "is_price_reduced": null,
-            "is_new_listing": true,
+            "is_new_listing": false,
             "is_sales_builder": null,
             "is_usda_eligible": null,
             "__typename": "SearchHomeFlags"
