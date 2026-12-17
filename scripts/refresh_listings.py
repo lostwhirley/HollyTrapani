@@ -20,6 +20,11 @@ HOMES_LISTINGS_FILE = os.path.join(REPO_ROOT, "listings.json")
 SOLD_LISTINGS_FILE = os.path.join(REPO_ROOT, "sold-listings.json")
 REVIEWS_FILE = os.path.join(REPO_ROOT, "reviews.json")
 
+# Properties the API wrongly reports as sold (MLS feed glitches) — never add to sold-listings.json
+NOT_SOLD_IDS = {
+    "9606074382",  # 4151 Traditions Dr — still for sale
+}
+
 def get_headers():
     """Get API headers"""
     return {
@@ -250,7 +255,7 @@ def update_sold_listings(newly_sold):
 
     added = 0
     for entry in newly_sold:
-        if entry['property_id'] not in existing_ids:
+        if entry['property_id'] not in existing_ids and entry['property_id'] not in NOT_SOLD_IDS:
             existing.insert(0, entry)  # newest first
             added += 1
 

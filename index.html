@@ -2561,6 +2561,19 @@
 </footer>
 
 <script>
+  // Days-to-pending for active pending listings, shown as the gold badge (keyed by property_id)
+  const PENDING_DAYS = {
+    '9914610936': 27, // 6560 Legacy Way
+  };
+
+  function activeBadgeHtml(listing) {
+    if (!listing.flags?.is_pending) return '';
+    const days = PENDING_DAYS[listing.property_id];
+    return days
+      ? `<div class="pending-badge"><div class="pending-badge-label">Pending<br>In</div><div class="pending-badge-days">${days}</div><div class="pending-badge-label" style="font-size: 0.55rem; margin-top: 2px;">Days</div></div>`
+      : `<div class="listing-badge">Pending</div>`;
+  }
+
   // Contact form handler (optional - prevents default for demo)
   // Fetch and display listings from API
   async function loadListings() {
@@ -2606,7 +2619,7 @@
             ? `<img src="${photo}" alt="${line}" style="width: 100%; height: 280px; object-fit: cover; display: block;">`
             : `<div style="height: 280px; background: var(--light); display: flex; align-items: center; justify-content: center; color: var(--text-muted); font-family: 'Jost', sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Photos Loading...</div>`;
 
-          const badgeHtml = isPending ? `<div class="listing-badge">Pending</div>` : '';
+          const badgeHtml = activeBadgeHtml(listing);
 
           card.innerHTML = `
             <div class="listing-card">
@@ -2777,7 +2790,7 @@
           ? `<img src="${photo}" alt="${line}" style="width: 100%; height: 280px; object-fit: cover; display: block;">`
           : `<div style="height: 280px; background: var(--light); display: flex; align-items: center; justify-content: center; color: var(--text-muted); font-family: 'Jost', sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Photos Loading...</div>`;
 
-        const badgeHtml = isPending ? `<div class="listing-badge">Pending</div>` : '';
+        const badgeHtml = activeBadgeHtml(listing);
 
         card.innerHTML = `
           <div class="listing-card">
