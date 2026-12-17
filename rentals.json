@@ -4458,7 +4458,703 @@
                     "date": "2026-12-07"
                   }
                 ],
-                "historical_values": null,
+                "historical_values": [
+                  {
+                    "__typename": "HistoricalEstimate",
+                    "source": {
+                      "__typename": "EstimateSource",
+                      "type": "quantarium",
+                      "name": "Quantarium"
+                    },
+                    "estimates": [
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 464613,
+                        "date": "2026-12-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 463240,
+                        "date": "2026-11-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 470805,
+                        "date": "2026-10-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 473826,
+                        "date": "2026-09-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 436088,
+                        "date": "2026-08-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 463661,
+                        "date": "2026-07-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 463192,
+                        "date": "2026-06-24"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 468049,
+                        "date": "2026-05-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 471654,
+                        "date": "2026-04-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 477940,
+                        "date": "2026-03-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 491215,
+                        "date": "2026-02-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 496698,
+                        "date": "2026-01-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 501462,
+                        "date": "2025-12-31"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 403643,
+                        "date": "2025-11-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 417943,
+                        "date": "2025-10-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 412566,
+                        "date": "2025-09-24"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 423822,
+                        "date": "2025-08-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 419651,
+                        "date": "2025-07-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 436529,
+                        "date": "2025-06-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 436917,
+                        "date": "2025-05-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 441723,
+                        "date": "2025-04-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 442017,
+                        "date": "2025-03-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 455556,
+                        "date": "2025-02-12"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 463770,
+                        "date": "2025-01-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 462058,
+                        "date": "2024-12-18"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 462404,
+                        "date": "2024-11-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 461151,
+                        "date": "2024-10-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 464477,
+                        "date": "2024-09-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 468414,
+                        "date": "2024-08-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 471768,
+                        "date": "2024-07-31"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 466264,
+                        "date": "2024-06-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 467563,
+                        "date": "2024-05-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 470268,
+                        "date": "2024-04-24"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 465018,
+                        "date": "2024-03-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 476397,
+                        "date": "2024-02-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 456905,
+                        "date": "2024-01-31"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 440034,
+                        "date": "2023-12-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 436741,
+                        "date": "2023-11-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 442711,
+                        "date": "2023-10-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 439950,
+                        "date": "2023-09-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 441822,
+                        "date": "2023-08-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 444185,
+                        "date": "2023-07-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 420585,
+                        "date": "2023-06-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 435650,
+                        "date": "2023-05-31"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 432186,
+                        "date": "2023-04-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 437654,
+                        "date": "2023-03-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 435342,
+                        "date": "2023-02-22"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 424780,
+                        "date": "2023-01-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 434121,
+                        "date": "2022-12-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 429956,
+                        "date": "2022-11-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 435061,
+                        "date": "2022-10-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 447345,
+                        "date": "2022-09-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 452360,
+                        "date": "2022-08-31"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 455884,
+                        "date": "2022-07-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 485265,
+                        "date": "2022-06-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 552066,
+                        "date": "2022-05-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 474909,
+                        "date": "2022-04-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 422817,
+                        "date": "2022-03-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 392219,
+                        "date": "2022-02-23"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 384922,
+                        "date": "2022-01-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 385855,
+                        "date": "2021-12-29"
+                      }
+                    ]
+                  },
+                  {
+                    "__typename": "HistoricalEstimate",
+                    "source": {
+                      "__typename": "EstimateSource",
+                      "type": "corelogic",
+                      "name": "Cotality\u2122"
+                    },
+                    "estimates": [
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 463100,
+                        "date": "2026-12-07"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 458000,
+                        "date": "2026-11-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 458200,
+                        "date": "2026-10-05"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 465800,
+                        "date": "2026-09-08"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 465500,
+                        "date": "2026-08-10"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 461800,
+                        "date": "2026-07-06"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 466000,
+                        "date": "2026-06-08"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 458000,
+                        "date": "2026-05-05"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 474600,
+                        "date": "2026-04-13"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 485100,
+                        "date": "2026-03-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 479400,
+                        "date": "2026-02-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 481900,
+                        "date": "2026-01-05"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 451100,
+                        "date": "2025-12-08"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 446900,
+                        "date": "2025-11-10"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 479000,
+                        "date": "2025-10-06"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 476700,
+                        "date": "2025-09-08"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 471500,
+                        "date": "2025-08-11"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 467300,
+                        "date": "2025-07-07"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 471000,
+                        "date": "2025-06-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 457300,
+                        "date": "2025-05-05"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 437800,
+                        "date": "2025-04-07"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 436100,
+                        "date": "2025-03-10"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 472800,
+                        "date": "2025-02-10"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 456800,
+                        "date": "2025-01-06"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 462300,
+                        "date": "2024-12-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 436100,
+                        "date": "2024-11-04"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 468300,
+                        "date": "2024-10-07"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 449900,
+                        "date": "2024-09-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 501800,
+                        "date": "2024-08-05"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 447900,
+                        "date": "2024-07-08"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 420500,
+                        "date": "2024-06-10"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 420500,
+                        "date": "2024-05-06"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 427000,
+                        "date": "2024-04-01"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 400500,
+                        "date": "2024-03-04"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 470900,
+                        "date": "2024-02-05"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 403400,
+                        "date": "2024-01-08"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 472500,
+                        "date": "2023-12-04"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 444900,
+                        "date": "2023-11-06"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 433300,
+                        "date": "2023-10-09"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 462000,
+                        "date": "2023-09-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 471300,
+                        "date": "2023-08-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 465600,
+                        "date": "2023-07-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 466000,
+                        "date": "2023-06-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 456900,
+                        "date": "2023-05-30"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 440500,
+                        "date": "2023-04-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 445600,
+                        "date": "2023-03-25"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 440900,
+                        "date": "2023-02-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 434300,
+                        "date": "2023-01-31"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 428500,
+                        "date": "2022-12-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 413800,
+                        "date": "2022-11-24"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 432500,
+                        "date": "2022-10-20"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 430800,
+                        "date": "2022-09-24"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 412600,
+                        "date": "2022-08-28"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 398100,
+                        "date": "2022-07-24"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 395000,
+                        "date": "2022-06-29"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 388700,
+                        "date": "2022-05-20"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 385500,
+                        "date": "2022-04-26"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 352300,
+                        "date": "2022-03-23"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 355200,
+                        "date": "2022-02-27"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 348500,
+                        "date": "2022-01-18"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 343600,
+                        "date": "2021-12-27"
+                      }
+                    ]
+                  },
+                  {
+                    "__typename": "HistoricalEstimate",
+                    "source": {
+                      "__typename": "EstimateSource",
+                      "type": "collateral",
+                      "name": "Collateral Analytics"
+                    },
+                    "estimates": [
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 480000,
+                        "date": "2026-12-04"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 480000,
+                        "date": "2026-11-08"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 480000,
+                        "date": "2026-10-14"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 437000,
+                        "date": "2026-09-15"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 480000,
+                        "date": "2026-08-13"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 480000,
+                        "date": "2026-07-14"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 480000,
+                        "date": "2026-06-14"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 480000,
+                        "date": "2026-05-15"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 493000,
+                        "date": "2026-04-14"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 509000,
+                        "date": "2026-03-14"
+                      },
+                      {
+                        "__typename": "EstimateRecord",
+                        "estimate": 509000,
+                        "date": "2026-02-11"
+                      }
+                    ]
+                  }
+                ],
                 "forecast_values": [
                   {
                     "__typename": "ForecastEstimate",
@@ -4610,29 +5306,7 @@
               "one_time_fees": null,
               "units": null
             }
-          },
-          "errors": [
-            {
-              "message": "The user aborted a request.",
-              "locations": [
-                {
-                  "line": 1,
-                  "column": 4185
-                }
-              ],
-              "path": [
-                "home",
-                "estimates",
-                "historical_values"
-              ],
-              "extensions": {
-                "code": "INTERNAL_SERVER_ERROR",
-                "type": "aborted",
-                "message": "The user aborted a request.",
-                "service": "content-subgraph"
-              }
-            }
-          ]
+          }
         },
         {
           "data": {
