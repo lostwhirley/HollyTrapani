@@ -18,6 +18,7 @@ client = Anthropic()
 FRED_MORTGAGE_30YR = "MORTGAGE30US"
 FRED_MORTGAGE_15YR = "MORTGAGE15US"
 FRED_CSV_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv"
+PMMS_CSV_URL = "https://www.freddiemac.com/pmms/docs/PMMS_history.csv"
 CENSUS_ACS_URL = "https://api.census.gov/data/2023/acs/acs5"
 LISTINGS_PATH = "all-listings.json"
 OUTPUT_PATH = "articles.json"
@@ -39,7 +40,7 @@ Return your response as a valid JSON object with these exact fields:
 def fetch_fred_rate(series_id):
     """Fetch the latest rate from FRED."""
     url = f"{FRED_CSV_URL}?id={series_id}"
-    resp = requests.get(url, timeout=10)
+    resp = requests.get(url, timeout=30)
     resp.raise_for_status()
 
     reader = csv.reader(io.StringIO(resp.text))
@@ -51,6 +52,29 @@ def fetch_fred_rate(series_id):
 
     last_date, last_value = rows[-1]
     return float(last_value), last_date
+
+
+def fetch_pmms_rate(column):
+    """Fetch the latest rate from Freddie Mac PMMS (the source FRED's MORTGAGE series mirror)."""
+    resp = requests.get(PMMS_CSV_URL, timeout=30)
+    resp.raise_for_status()
+
+    rows = [row for row in csv.DictReader(io.StringIO(resp.text)) if row.get(column, '').strip()]
+    if not rows:
+        raise ValueError(f"No data found for PMMS {column}")
+
+    last = rows[-1]
+    last_date = datetime.strptime(last['date'], '%m/%d/%Y').strftime('%Y-%m-%d')
+    return float(last[column]), last_date
+
+
+def fetch_mortgage_rate(series_id, pmms_column):
+    """FRED often times out from GitHub Actions runners, so fall back to Freddie Mac directly."""
+    try:
+        return fetch_fred_rate(series_id)
+    except Exception as e:
+        print(f"  ⚠ FRED {series_id} failed ({e}); trying Freddie Mac PMMS")
+        return fetch_pmms_rate(pmms_column)
 
 
 def fetch_census_data():
@@ -192,8 +216,8 @@ def main():
 
     try:
         # Fetch FRED mortgage rates
-        rate_30yr, fred_30yr_date = fetch_fred_rate(FRED_MORTGAGE_30YR)
-        rate_15yr, fred_15yr_date = fetch_fred_rate(FRED_MORTGAGE_15YR)
+        rate_30yr, fred_30yr_date = fetch_mortgage_rate(FRED_MORTGAGE_30YR, 'pmms30')
+        rate_15yr, fred_15yr_date = fetch_mortgage_rate(FRED_MORTGAGE_15YR, 'pmms15')
         print(f"  30-year rate: {rate_30yr}% (as of {fred_30yr_date})")
         print(f"  15-year rate: {rate_15yr}% (as of {fred_15yr_date})")
 
