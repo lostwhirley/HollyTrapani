@@ -197,8 +197,16 @@ def main():
         print(f"  30-year rate: {rate_30yr}% (as of {fred_30yr_date})")
         print(f"  15-year rate: {rate_15yr}% (as of {fred_15yr_date})")
 
-        # Fetch Census data
-        median_value, median_rent, homeownership_rate = fetch_census_data()
+        # Fetch Census data (ACS 2023 values are static, so fall back to the last snapshot if the API fails)
+        try:
+            median_value, median_rent, homeownership_rate = fetch_census_data()
+        except Exception as e:
+            print(f"  ⚠ Census API failed ({e}); using last saved values from {OUTPUT_PATH}")
+            with open(OUTPUT_PATH, 'r') as f:
+                snapshot = json.load(f)['data_snapshot']
+            median_value = snapshot['collier_median_home_value']
+            median_rent = snapshot['collier_median_gross_rent']
+            homeownership_rate = snapshot['collier_homeownership_rate']
         print(f"  Collier County median home value: ${median_value:,}")
         print(f"  Collier County median rent: ${median_rent}/month")
         print(f"  Homeownership rate: {homeownership_rate}%")
