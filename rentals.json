@@ -25,11 +25,11 @@
                   "__typename": "MortgageEstimate",
                   "loan_amount": 4160,
                   "monthly_payment": 554,
-                  "total_payment": 10102,
+                  "total_payment": 10144,
                   "down_payment": 1040,
                   "average_rate": {
                     "__typename": "Rate",
-                    "rate": 0.07137,
+                    "rate": 0.07179,
                     "loan_type": {
                       "__typename": "LoanType",
                       "term": 30
@@ -75,7 +75,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fix"
                     },
-                    "rate": 0.07137
+                    "rate": 0.07179
                   },
                   {
                     "__typename": "Rate",
@@ -83,7 +83,7 @@
                       "__typename": "LoanType",
                       "loan_id": "twenty_year_fix"
                     },
-                    "rate": 0.06964
+                    "rate": 0.06982
                   },
                   {
                     "__typename": "Rate",
@@ -91,7 +91,7 @@
                       "__typename": "LoanType",
                       "loan_id": "fifteen_year_fix"
                     },
-                    "rate": 0.06298
+                    "rate": 0.06348
                   },
                   {
                     "__typename": "Rate",
@@ -99,7 +99,7 @@
                       "__typename": "LoanType",
                       "loan_id": "ten_year_fix"
                     },
-                    "rate": 0.06173
+                    "rate": 0.0623
                   },
                   {
                     "__typename": "Rate",
@@ -107,7 +107,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fha"
                     },
-                    "rate": 0.06594
+                    "rate": 0.06679
                   },
                   {
                     "__typename": "Rate",
@@ -115,7 +115,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_va"
                     },
-                    "rate": 0.06672
+                    "rate": 0.0674
                   },
                   {
                     "__typename": "Rate",
@@ -123,7 +123,7 @@
                       "__typename": "LoanType",
                       "loan_id": "five_one_arm"
                     },
-                    "rate": 0.06795
+                    "rate": 0.06776
                   },
                   {
                     "__typename": "Rate",
@@ -131,7 +131,7 @@
                       "__typename": "LoanType",
                       "loan_id": "seven_one_arm"
                     },
-                    "rate": 0.0682
+                    "rate": 0.07029
                   }
                 ]
               },
@@ -3382,11 +3382,11 @@
                   "__typename": "MortgageEstimate",
                   "loan_amount": 3200,
                   "monthly_payment": 573,
-                  "total_payment": 7771,
+                  "total_payment": 7803,
                   "down_payment": 800,
                   "average_rate": {
                     "__typename": "Rate",
-                    "rate": 0.07137,
+                    "rate": 0.07179,
                     "loan_type": {
                       "__typename": "LoanType",
                       "term": 30
@@ -3432,7 +3432,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fix"
                     },
-                    "rate": 0.07137
+                    "rate": 0.07179
                   },
                   {
                     "__typename": "Rate",
@@ -3440,7 +3440,7 @@
                       "__typename": "LoanType",
                       "loan_id": "twenty_year_fix"
                     },
-                    "rate": 0.06964
+                    "rate": 0.06982
                   },
                   {
                     "__typename": "Rate",
@@ -3448,7 +3448,7 @@
                       "__typename": "LoanType",
                       "loan_id": "fifteen_year_fix"
                     },
-                    "rate": 0.06298
+                    "rate": 0.06348
                   },
                   {
                     "__typename": "Rate",
@@ -3456,7 +3456,7 @@
                       "__typename": "LoanType",
                       "loan_id": "ten_year_fix"
                     },
-                    "rate": 0.06173
+                    "rate": 0.0623
                   },
                   {
                     "__typename": "Rate",
@@ -3464,7 +3464,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fha"
                     },
-                    "rate": 0.06594
+                    "rate": 0.06679
                   },
                   {
                     "__typename": "Rate",
@@ -3472,7 +3472,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_va"
                     },
-                    "rate": 0.06672
+                    "rate": 0.0674
                   },
                   {
                     "__typename": "Rate",
@@ -3480,7 +3480,7 @@
                       "__typename": "LoanType",
                       "loan_id": "five_one_arm"
                     },
-                    "rate": 0.06795
+                    "rate": 0.06776
                   },
                   {
                     "__typename": "Rate",
@@ -3488,7 +3488,7 @@
                       "__typename": "LoanType",
                       "loan_id": "seven_one_arm"
                     },
-                    "rate": 0.0682
+                    "rate": 0.07029
                   }
                 ]
               },
@@ -7784,9 +7784,21 @@
                       "type": "quantarium",
                       "name": "Quantarium"
                     },
-                    "estimate": 464613,
-                    "estimate_high": 483197,
-                    "estimate_low": 446028,
+                    "estimate": 466315,
+                    "estimate_high": 512946,
+                    "estimate_low": 419683,
+                    "date": "2026-12-16"
+                  },
+                  {
+                    "__typename": "LatestEstimate",
+                    "source": {
+                      "__typename": "EstimateSource",
+                      "type": "collateral",
+                      "name": "Collateral Analytics"
+                    },
+                    "estimate": 480000,
+                    "estimate_high": 547200,
+                    "estimate_low": 412800,
                     "date": "2026-12-09"
                   },
                   {
@@ -7800,18 +7812,6 @@
                     "estimate_high": 495300,
                     "estimate_low": 430900,
                     "date": "2026-12-07"
-                  },
-                  {
-                    "__typename": "LatestEstimate",
-                    "source": {
-                      "__typename": "EstimateSource",
-                      "type": "collateral",
-                      "name": "Collateral Analytics"
-                    },
-                    "estimate": 480000,
-                    "estimate_high": 537600,
-                    "estimate_low": 422400,
-                    "date": "2026-12-04"
                   }
                 ],
                 "historical_values": [
@@ -7825,8 +7825,8 @@
                     "estimates": [
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 464613,
-                        "date": "2026-12-09"
+                        "estimate": 466315,
+                        "date": "2026-12-16"
                       },
                       {
                         "__typename": "EstimateRecord",
@@ -8456,12 +8456,12 @@
                       {
                         "__typename": "EstimateRecord",
                         "estimate": 480000,
-                        "date": "2026-12-04"
+                        "date": "2026-12-09"
                       },
                       {
                         "__typename": "EstimateRecord",
                         "estimate": 480000,
-                        "date": "2026-11-08"
+                        "date": "2026-11-11"
                       },
                       {
                         "__typename": "EstimateRecord",
@@ -8522,62 +8522,62 @@
                     "estimates": [
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 464232,
+                        "estimate": 465932,
                         "date": "2027-01-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 463846,
+                        "estimate": 465545,
                         "date": "2027-02-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 463459,
+                        "estimate": 465156,
                         "date": "2027-03-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 463070,
+                        "estimate": 464766,
                         "date": "2027-04-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 462680,
+                        "estimate": 464375,
                         "date": "2027-05-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 462287,
+                        "estimate": 463980,
                         "date": "2027-06-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 461893,
+                        "estimate": 463586,
                         "date": "2027-07-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 461497,
+                        "estimate": 463188,
                         "date": "2027-08-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 461100,
+                        "estimate": 462789,
                         "date": "2027-09-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 460701,
+                        "estimate": 462389,
                         "date": "2027-10-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 460301,
+                        "estimate": 461987,
                         "date": "2027-11-01"
                       },
                       {
                         "__typename": "EstimateRecord",
-                        "estimate": 459897,
+                        "estimate": 461582,
                         "date": "2027-12-01"
                       }
                     ]
