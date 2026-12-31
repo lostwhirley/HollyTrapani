@@ -25,11 +25,11 @@
                   "__typename": "MortgageEstimate",
                   "loan_amount": 4160,
                   "monthly_payment": 554,
-                  "total_payment": 10228,
+                  "total_payment": 10221,
                   "down_payment": 1040,
                   "average_rate": {
                     "__typename": "Rate",
-                    "rate": 0.07262,
+                    "rate": 0.07255,
                     "loan_type": {
                       "__typename": "LoanType",
                       "term": 30
@@ -75,7 +75,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fix"
                     },
-                    "rate": 0.07262
+                    "rate": 0.07255
                   },
                   {
                     "__typename": "Rate",
@@ -83,7 +83,7 @@
                       "__typename": "LoanType",
                       "loan_id": "twenty_year_fix"
                     },
-                    "rate": 0.07101
+                    "rate": 0.07111
                   },
                   {
                     "__typename": "Rate",
@@ -91,7 +91,7 @@
                       "__typename": "LoanType",
                       "loan_id": "fifteen_year_fix"
                     },
-                    "rate": 0.06446
+                    "rate": 0.06444
                   },
                   {
                     "__typename": "Rate",
@@ -99,7 +99,7 @@
                       "__typename": "LoanType",
                       "loan_id": "ten_year_fix"
                     },
-                    "rate": 0.06354
+                    "rate": 0.06366
                   },
                   {
                     "__typename": "Rate",
@@ -107,7 +107,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fha"
                     },
-                    "rate": 0.067
+                    "rate": 0.06702
                   },
                   {
                     "__typename": "Rate",
@@ -115,7 +115,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_va"
                     },
-                    "rate": 0.06797
+                    "rate": 0.06815
                   },
                   {
                     "__typename": "Rate",
@@ -123,7 +123,7 @@
                       "__typename": "LoanType",
                       "loan_id": "five_one_arm"
                     },
-                    "rate": 0.07178
+                    "rate": 0.07125
                   },
                   {
                     "__typename": "Rate",
@@ -131,7 +131,7 @@
                       "__typename": "LoanType",
                       "loan_id": "seven_one_arm"
                     },
-                    "rate": 0.07271
+                    "rate": 0.07232
                   }
                 ]
               },
@@ -3382,11 +3382,11 @@
                   "__typename": "MortgageEstimate",
                   "loan_amount": 3200,
                   "monthly_payment": 573,
-                  "total_payment": 7868,
+                  "total_payment": 7863,
                   "down_payment": 800,
                   "average_rate": {
                     "__typename": "Rate",
-                    "rate": 0.07262,
+                    "rate": 0.07255,
                     "loan_type": {
                       "__typename": "LoanType",
                       "term": 30
@@ -3432,7 +3432,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fix"
                     },
-                    "rate": 0.07262
+                    "rate": 0.07255
                   },
                   {
                     "__typename": "Rate",
@@ -3440,7 +3440,7 @@
                       "__typename": "LoanType",
                       "loan_id": "twenty_year_fix"
                     },
-                    "rate": 0.07101
+                    "rate": 0.07111
                   },
                   {
                     "__typename": "Rate",
@@ -3448,7 +3448,7 @@
                       "__typename": "LoanType",
                       "loan_id": "fifteen_year_fix"
                     },
-                    "rate": 0.06446
+                    "rate": 0.06444
                   },
                   {
                     "__typename": "Rate",
@@ -3456,7 +3456,7 @@
                       "__typename": "LoanType",
                       "loan_id": "ten_year_fix"
                     },
-                    "rate": 0.06354
+                    "rate": 0.06366
                   },
                   {
                     "__typename": "Rate",
@@ -3464,7 +3464,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fha"
                     },
-                    "rate": 0.067
+                    "rate": 0.06702
                   },
                   {
                     "__typename": "Rate",
@@ -3472,7 +3472,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_va"
                     },
-                    "rate": 0.06797
+                    "rate": 0.06815
                   },
                   {
                     "__typename": "Rate",
@@ -3480,7 +3480,7 @@
                       "__typename": "LoanType",
                       "loan_id": "five_one_arm"
                     },
-                    "rate": 0.07178
+                    "rate": 0.07125
                   },
                   {
                     "__typename": "Rate",
@@ -3488,7 +3488,7 @@
                       "__typename": "LoanType",
                       "loan_id": "seven_one_arm"
                     },
-                    "rate": 0.07271
+                    "rate": 0.07232
                   }
                 ]
               },
@@ -7801,18 +7801,6 @@
                     "__typename": "LatestEstimate",
                     "source": {
                       "__typename": "EstimateSource",
-                      "type": "collateral",
-                      "name": "Collateral Analytics"
-                    },
-                    "estimate": 480000,
-                    "estimate_high": 547200,
-                    "estimate_low": 412800,
-                    "date": "2026-12-09"
-                  },
-                  {
-                    "__typename": "LatestEstimate",
-                    "source": {
-                      "__typename": "EstimateSource",
                       "type": "quantarium",
                       "name": "Quantarium"
                     },
@@ -7820,6 +7808,18 @@
                     "estimate_high": 524332,
                     "estimate_low": 395549,
                     "date": "2026-12-23"
+                  },
+                  {
+                    "__typename": "LatestEstimate",
+                    "source": {
+                      "__typename": "EstimateSource",
+                      "type": "collateral",
+                      "name": "Collateral Analytics"
+                    },
+                    "estimate": 480000,
+                    "estimate_high": 547200,
+                    "estimate_low": 412800,
+                    "date": "2026-12-09"
                   }
                 ],
                 "historical_values": [
@@ -8695,11 +8695,11 @@
                   "__typename": "MortgageEstimate",
                   "loan_amount": 3996,
                   "monthly_payment": 36,
-                  "total_payment": 9825,
+                  "total_payment": 9818,
                   "down_payment": 999,
                   "average_rate": {
                     "__typename": "Rate",
-                    "rate": 0.07262,
+                    "rate": 0.07255,
                     "loan_type": {
                       "__typename": "LoanType",
                       "term": 30
@@ -8745,7 +8745,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fix"
                     },
-                    "rate": 0.07262
+                    "rate": 0.07255
                   },
                   {
                     "__typename": "Rate",
@@ -8753,7 +8753,7 @@
                       "__typename": "LoanType",
                       "loan_id": "twenty_year_fix"
                     },
-                    "rate": 0.07101
+                    "rate": 0.07111
                   },
                   {
                     "__typename": "Rate",
@@ -8761,7 +8761,7 @@
                       "__typename": "LoanType",
                       "loan_id": "fifteen_year_fix"
                     },
-                    "rate": 0.06446
+                    "rate": 0.06444
                   },
                   {
                     "__typename": "Rate",
@@ -8769,7 +8769,7 @@
                       "__typename": "LoanType",
                       "loan_id": "ten_year_fix"
                     },
-                    "rate": 0.06354
+                    "rate": 0.06366
                   },
                   {
                     "__typename": "Rate",
@@ -8777,7 +8777,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fha"
                     },
-                    "rate": 0.067
+                    "rate": 0.06702
                   },
                   {
                     "__typename": "Rate",
@@ -8785,7 +8785,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_va"
                     },
-                    "rate": 0.06797
+                    "rate": 0.06815
                   },
                   {
                     "__typename": "Rate",
@@ -8793,7 +8793,7 @@
                       "__typename": "LoanType",
                       "loan_id": "five_one_arm"
                     },
-                    "rate": 0.07178
+                    "rate": 0.07125
                   },
                   {
                     "__typename": "Rate",
@@ -8801,7 +8801,7 @@
                       "__typename": "LoanType",
                       "loan_id": "seven_one_arm"
                     },
-                    "rate": 0.07271
+                    "rate": 0.07232
                   }
                 ]
               },
@@ -11478,11 +11478,11 @@
                   "__typename": "MortgageEstimate",
                   "loan_amount": 3996,
                   "monthly_payment": 36,
-                  "total_payment": 9825,
+                  "total_payment": 9818,
                   "down_payment": 999,
                   "average_rate": {
                     "__typename": "Rate",
-                    "rate": 0.07262,
+                    "rate": 0.07255,
                     "loan_type": {
                       "__typename": "LoanType",
                       "term": 30
@@ -11528,7 +11528,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fix"
                     },
-                    "rate": 0.07262
+                    "rate": 0.07255
                   },
                   {
                     "__typename": "Rate",
@@ -11536,7 +11536,7 @@
                       "__typename": "LoanType",
                       "loan_id": "twenty_year_fix"
                     },
-                    "rate": 0.07101
+                    "rate": 0.07111
                   },
                   {
                     "__typename": "Rate",
@@ -11544,7 +11544,7 @@
                       "__typename": "LoanType",
                       "loan_id": "fifteen_year_fix"
                     },
-                    "rate": 0.06446
+                    "rate": 0.06444
                   },
                   {
                     "__typename": "Rate",
@@ -11552,7 +11552,7 @@
                       "__typename": "LoanType",
                       "loan_id": "ten_year_fix"
                     },
-                    "rate": 0.06354
+                    "rate": 0.06366
                   },
                   {
                     "__typename": "Rate",
@@ -11560,7 +11560,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_fha"
                     },
-                    "rate": 0.067
+                    "rate": 0.06702
                   },
                   {
                     "__typename": "Rate",
@@ -11568,7 +11568,7 @@
                       "__typename": "LoanType",
                       "loan_id": "thirty_year_va"
                     },
-                    "rate": 0.06797
+                    "rate": 0.06815
                   },
                   {
                     "__typename": "Rate",
@@ -11576,7 +11576,7 @@
                       "__typename": "LoanType",
                       "loan_id": "five_one_arm"
                     },
-                    "rate": 0.07178
+                    "rate": 0.07125
                   },
                   {
                     "__typename": "Rate",
@@ -11584,7 +11584,7 @@
                       "__typename": "LoanType",
                       "loan_id": "seven_one_arm"
                     },
-                    "rate": 0.07271
+                    "rate": 0.07232
                   }
                 ]
               },
